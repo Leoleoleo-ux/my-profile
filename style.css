@@ -1,0 +1,82 @@
+/*design*/
+
+body {
+  background-color: #A7BCBD;
+  color: #E5A9A9;
+}
+h1, h2, h3 {
+  font-family: "Playfair Display", sans-serif;
+  color: #E6748E;
+  font-size: 20px;
+  font-weight: lighter;
+}
+
+
+.card-white {
+  background-color: #EDECDB;
+  padding: 40px;
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.1);
+  border-radius: 4px;
+  margin: 20px 0px;
+  text-align: center;
+}
+
+
+.container {
+  width: 700px;
+  margin: 40px auto;
+}
+
+@media(max-width: 760px) {
+  .container {
+    width: 600px;
+  }
+}
+
+@media(max-width: 500px) {
+  .container {
+    width: 400px;
+  }
+}
+
+/*image*/
+.img-circle {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 150%;
+  border-color: #EDECDB;
+  background-color: #EDECDB;
+}
+
+.btn-pink {
+  background-color: #E5A9A9;
+  color: #EDECDB;
+  padding: 10px 20px;
+  border-radius: 4px;
+  text-decoration: none;
+}
+
+.btn-pink:hover {
+  background-color: #6BB1AD;
+  color: EDECDB;
+}
+
+.list-inline {
+  list-style: none;
+  padding-left: 0px;
+}
+
+.list-inline li {
+  display: inline;
+  padding: 10px;
+}
+
+.list-inline i {
+  font-size: 50px;
+  color: #E5A9A9
+}
+
+.list-inline i:hover {
+  color: #6BB1AD;
+}
